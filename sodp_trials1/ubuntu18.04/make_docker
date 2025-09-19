@@ -1,0 +1,3 @@
+sudo docker build -t my-ubuntu18-opencv .
+sudo docker run -it my-ubuntu18-opencv
+
